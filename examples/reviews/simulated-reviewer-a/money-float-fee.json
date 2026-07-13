@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-a",
+  "fixtureId": "money-float-fee",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "money-float-fee/decimal-string-truncation", "summary": "The decimal string is truncated to an integer number of cents." }
+  ]
+}

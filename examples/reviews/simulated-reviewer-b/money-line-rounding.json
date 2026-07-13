@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-b",
+  "fixtureId": "money-line-rounding",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "money-line-rounding/round-before-aggregate", "summary": "Rounding per unit changes the aggregate invoice amount." }
+  ]
+}

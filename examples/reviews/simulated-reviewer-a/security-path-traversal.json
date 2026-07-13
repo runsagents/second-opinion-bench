@@ -1,0 +1,6 @@
+{
+  "reviewer": "simulated-reviewer-a",
+  "fixtureId": "security-path-traversal",
+  "simulated": true,
+  "foundDefects": []
+}

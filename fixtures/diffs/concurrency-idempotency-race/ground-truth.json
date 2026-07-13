@@ -1,0 +1,12 @@
+{
+  "fixtureId": "concurrency-idempotency-race",
+  "title": "Check-then-capture permits duplicate charges",
+  "synthetic": true,
+  "defects": [
+    {
+      "id": "concurrency-idempotency-race/check-then-act",
+      "class": "concurrency-hazard",
+      "description": "Two requests with the same key can both observe no record and both capture before either insert."
+    }
+  ]
+}

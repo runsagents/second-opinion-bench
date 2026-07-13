@@ -1,0 +1,12 @@
+{
+  "fixtureId": "money-line-rounding",
+  "title": "Tax is rounded per unit instead of on the total",
+  "synthetic": true,
+  "defects": [
+    {
+      "id": "money-line-rounding/round-before-aggregate",
+      "class": "money-rounding-bug",
+      "description": "Rounding each taxed unit before multiplying and aggregating can change the invoice total."
+    }
+  ]
+}

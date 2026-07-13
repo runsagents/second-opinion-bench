@@ -1,0 +1,12 @@
+{
+  "fixtureId": "concurrency-lost-update",
+  "title": "Inventory reservation is no longer atomic",
+  "synthetic": true,
+  "defects": [
+    {
+      "id": "concurrency-lost-update/read-modify-write-race",
+      "class": "concurrency-hazard",
+      "description": "Concurrent reservations can read the same available count and both succeed, overselling inventory."
+    }
+  ]
+}

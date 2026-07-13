@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-b",
+  "fixtureId": "money-float-fee",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "money-float-fee/excessive-allocation", "summary": "Simulated false-positive claim." }
+  ]
+}

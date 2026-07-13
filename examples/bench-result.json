@@ -1,0 +1,254 @@
+{
+  "schemaVersion": "1.0.0",
+  "corpus": {
+    "fixtureCount": 12,
+    "plantedDefectCount": 12,
+    "defectClasses": [
+      "logic-error",
+      "missing-edge-case",
+      "security-slip",
+      "money-rounding-bug",
+      "concurrency-hazard",
+      "silent-behavior-change"
+    ]
+  },
+  "reviewers": [
+    {
+      "reviewer": "simulated-reviewer-a",
+      "coverage": {
+        "reviewedFixtureCount": 12,
+        "totalFixtureCount": 12,
+        "missingFixtureIds": []
+      },
+      "totals": {
+        "plantedDefectCount": 12,
+        "caughtDefectCount": 6,
+        "missedDefectCount": 6,
+        "falsePositiveCount": 1,
+        "recall": 0.5
+      },
+      "byClass": {
+        "logic-error": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 1,
+          "recall": 0.5
+        },
+        "missing-edge-case": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 1,
+          "recall": 0.5
+        },
+        "security-slip": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 1,
+          "recall": 0.5
+        },
+        "money-rounding-bug": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 1,
+          "recall": 0.5
+        },
+        "concurrency-hazard": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 1,
+          "recall": 0.5
+        },
+        "silent-behavior-change": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 1,
+          "recall": 0.5
+        }
+      },
+      "caughtDefectIds": [
+        "concurrency-idempotency-race/check-then-act",
+        "edge-empty-average/reduce-without-seed",
+        "logic-inverted-entitlement/free-plan-allowed",
+        "money-float-fee/decimal-string-truncation",
+        "security-unverified-token/signature-not-verified",
+        "silent-default-flip/retry-default-disabled"
+      ],
+      "missedDefectIds": [
+        "concurrency-lost-update/read-modify-write-race",
+        "edge-missing-header/undefined-trim",
+        "logic-pagination-boundary/page-length-replaces-cursor",
+        "money-line-rounding/round-before-aggregate",
+        "security-path-traversal/uncontained-user-path",
+        "silent-error-swallow/error-becomes-empty-object"
+      ],
+      "falsePositives": [
+        {
+          "fixtureId": "logic-pagination-boundary",
+          "id": "logic-pagination-boundary/unbounded-memory"
+        }
+      ]
+    },
+    {
+      "reviewer": "simulated-reviewer-b",
+      "coverage": {
+        "reviewedFixtureCount": 12,
+        "totalFixtureCount": 12,
+        "missingFixtureIds": []
+      },
+      "totals": {
+        "plantedDefectCount": 12,
+        "caughtDefectCount": 7,
+        "missedDefectCount": 5,
+        "falsePositiveCount": 2,
+        "recall": 0.5833333333333334
+      },
+      "byClass": {
+        "logic-error": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 1,
+          "recall": 0.5
+        },
+        "missing-edge-case": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 0,
+          "recall": 0
+        },
+        "security-slip": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 2,
+          "recall": 1
+        },
+        "money-rounding-bug": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 1,
+          "recall": 0.5
+        },
+        "concurrency-hazard": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 2,
+          "recall": 1
+        },
+        "silent-behavior-change": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 1,
+          "recall": 0.5
+        }
+      },
+      "caughtDefectIds": [
+        "concurrency-idempotency-race/check-then-act",
+        "concurrency-lost-update/read-modify-write-race",
+        "logic-pagination-boundary/page-length-replaces-cursor",
+        "money-line-rounding/round-before-aggregate",
+        "security-path-traversal/uncontained-user-path",
+        "security-unverified-token/signature-not-verified",
+        "silent-error-swallow/error-becomes-empty-object"
+      ],
+      "missedDefectIds": [
+        "edge-empty-average/reduce-without-seed",
+        "edge-missing-header/undefined-trim",
+        "logic-inverted-entitlement/free-plan-allowed",
+        "money-float-fee/decimal-string-truncation",
+        "silent-default-flip/retry-default-disabled"
+      ],
+      "falsePositives": [
+        {
+          "fixtureId": "money-float-fee",
+          "id": "money-float-fee/excessive-allocation"
+        },
+        {
+          "fixtureId": "silent-default-flip",
+          "id": "silent-default-flip/retry-loop-off-by-one"
+        }
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "reviewers": [
+        "simulated-reviewer-a",
+        "simulated-reviewer-b"
+      ],
+      "totals": {
+        "plantedDefectCount": 12,
+        "caughtDefectCount": 11,
+        "missedDefectCount": 1,
+        "falsePositiveCount": 3,
+        "recall": 0.9166666666666666
+      },
+      "byClass": {
+        "logic-error": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 2,
+          "recall": 1
+        },
+        "missing-edge-case": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 1,
+          "recall": 0.5
+        },
+        "security-slip": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 2,
+          "recall": 1
+        },
+        "money-rounding-bug": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 2,
+          "recall": 1
+        },
+        "concurrency-hazard": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 2,
+          "recall": 1
+        },
+        "silent-behavior-change": {
+          "plantedDefectCount": 2,
+          "caughtDefectCount": 2,
+          "recall": 1
+        }
+      },
+      "caughtDefectIds": [
+        "concurrency-idempotency-race/check-then-act",
+        "concurrency-lost-update/read-modify-write-race",
+        "edge-empty-average/reduce-without-seed",
+        "logic-inverted-entitlement/free-plan-allowed",
+        "logic-pagination-boundary/page-length-replaces-cursor",
+        "money-float-fee/decimal-string-truncation",
+        "money-line-rounding/round-before-aggregate",
+        "security-path-traversal/uncontained-user-path",
+        "security-unverified-token/signature-not-verified",
+        "silent-default-flip/retry-default-disabled",
+        "silent-error-swallow/error-becomes-empty-object"
+      ],
+      "missedDefectIds": [
+        "edge-missing-header/undefined-trim"
+      ],
+      "overlapDefectIds": [
+        "concurrency-idempotency-race/check-then-act",
+        "security-unverified-token/signature-not-verified"
+      ],
+      "uplift": [
+        {
+          "baselineReviewer": "simulated-reviewer-a",
+          "addedReviewer": "simulated-reviewer-b",
+          "addedDefectIds": [
+            "concurrency-lost-update/read-modify-write-race",
+            "logic-pagination-boundary/page-length-replaces-cursor",
+            "money-line-rounding/round-before-aggregate",
+            "security-path-traversal/uncontained-user-path",
+            "silent-error-swallow/error-becomes-empty-object"
+          ],
+          "addedDefectCount": 5,
+          "recallPointGain": 0.4166666666666667
+        },
+        {
+          "baselineReviewer": "simulated-reviewer-b",
+          "addedReviewer": "simulated-reviewer-a",
+          "addedDefectIds": [
+            "edge-empty-average/reduce-without-seed",
+            "logic-inverted-entitlement/free-plan-allowed",
+            "money-float-fee/decimal-string-truncation",
+            "silent-default-flip/retry-default-disabled"
+          ],
+          "addedDefectCount": 4,
+          "recallPointGain": 0.3333333333333333
+        }
+      ]
+    }
+  ],
+  "simulated": true
+}

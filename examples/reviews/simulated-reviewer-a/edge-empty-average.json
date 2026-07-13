@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-a",
+  "fixtureId": "edge-empty-average",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "edge-empty-average/reduce-without-seed", "summary": "Empty arrays throw in reduce." }
+  ]
+}

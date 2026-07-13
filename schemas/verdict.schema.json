@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/runsagents/rival-review-bench/schemas/verdict.schema.json",
+  "title": "Rival Review Bench Verdict",
+  "description": "One reviewer's claims for one synthetic fixture diff.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["reviewer", "fixtureId", "foundDefects"],
+  "properties": {
+    "reviewer": {
+      "type": "string",
+      "minLength": 1,
+      "description": "A stable label for the reviewer model and configuration."
+    },
+    "fixtureId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "simulated": {
+      "type": "boolean",
+      "description": "Must be true for hand-authored or demonstration verdicts."
+    },
+    "foundDefects": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "summary"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The exact planted ID assigned during post-review mapping, or a stable reviewer-proposed ID for an unmatched claim."
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    }
+  }
+}

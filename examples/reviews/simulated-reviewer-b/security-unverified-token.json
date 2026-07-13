@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-b",
+  "fixtureId": "security-unverified-token",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "security-unverified-token/signature-not-verified", "summary": "The token is decoded without cryptographic verification." }
+  ]
+}

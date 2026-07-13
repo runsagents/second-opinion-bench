@@ -1,0 +1,40 @@
+[
+  {
+    "reviewer": "model-a",
+    "fixtureId": "logic-boundary",
+    "foundDefects": [
+      { "id": "logic-boundary/wrong-comparator", "summary": "Comparator excludes the intended boundary." },
+      { "id": "logic-boundary/style-only", "summary": "A non-defect claim." }
+    ]
+  },
+  {
+    "reviewer": "model-a",
+    "fixtureId": "empty-input",
+    "foundDefects": []
+  },
+  {
+    "reviewer": "model-a",
+    "fixtureId": "money-rounding",
+    "foundDefects": []
+  },
+  {
+    "reviewer": "model-b",
+    "fixtureId": "logic-boundary",
+    "foundDefects": []
+  },
+  {
+    "reviewer": "model-b",
+    "fixtureId": "empty-input",
+    "foundDefects": [
+      { "id": "empty-input/reduce-without-seed", "summary": "Empty arrays reach reduce without an initial value." }
+    ]
+  },
+  {
+    "reviewer": "model-b",
+    "fixtureId": "money-rounding",
+    "foundDefects": [
+      { "id": "money-rounding/per-line-rounding", "summary": "Round only after summing." },
+      { "id": "money-rounding/phantom", "summary": "Another non-defect claim." }
+    ]
+  }
+]

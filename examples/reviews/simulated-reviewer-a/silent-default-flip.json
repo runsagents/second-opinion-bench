@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-a",
+  "fixtureId": "silent-default-flip",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "silent-default-flip/retry-default-disabled", "summary": "Omitted retry configuration now disables retries." }
+  ]
+}

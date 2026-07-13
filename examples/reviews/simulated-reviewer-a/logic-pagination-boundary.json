@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-a",
+  "fixtureId": "logic-pagination-boundary",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "logic-pagination-boundary/unbounded-memory", "summary": "Simulated false-positive claim." }
+  ]
+}

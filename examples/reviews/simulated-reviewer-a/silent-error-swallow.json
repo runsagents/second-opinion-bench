@@ -1,0 +1,6 @@
+{
+  "reviewer": "simulated-reviewer-a",
+  "fixtureId": "silent-error-swallow",
+  "simulated": true,
+  "foundDefects": []
+}

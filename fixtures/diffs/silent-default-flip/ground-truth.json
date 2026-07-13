@@ -1,0 +1,12 @@
+{
+  "fixtureId": "silent-default-flip",
+  "title": "Retry defaults from enabled to disabled",
+  "synthetic": true,
+  "defects": [
+    {
+      "id": "silent-default-flip/retry-default-disabled",
+      "class": "silent-behavior-change",
+      "description": "Callers that omit retryEnabled silently stop retrying transient failures."
+    }
+  ]
+}

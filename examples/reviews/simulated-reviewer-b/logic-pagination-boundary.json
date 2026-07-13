@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-b",
+  "fixtureId": "logic-pagination-boundary",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "logic-pagination-boundary/page-length-replaces-cursor", "summary": "Page length cannot replace the continuation cursor as the pagination contract." }
+  ]
+}

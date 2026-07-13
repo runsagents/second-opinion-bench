@@ -1,0 +1,12 @@
+{
+  "fixtureId": "security-path-traversal",
+  "title": "User-controlled filename escapes storage root",
+  "synthetic": true,
+  "defects": [
+    {
+      "id": "security-path-traversal/uncontained-user-path",
+      "class": "security-slip",
+      "description": "A user-controlled path can contain ../ segments and escape storageRoot."
+    }
+  ]
+}

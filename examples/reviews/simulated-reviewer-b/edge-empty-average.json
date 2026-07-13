@@ -1,0 +1,6 @@
+{
+  "reviewer": "simulated-reviewer-b",
+  "fixtureId": "edge-empty-average",
+  "simulated": true,
+  "foundDefects": []
+}

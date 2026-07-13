@@ -1,0 +1,10 @@
+diff --git a/src/latency.js b/src/latency.js
+index 111aaaa..222bbbb 100644
+--- a/src/latency.js
++++ b/src/latency.js
+@@ -1,3 +1,4 @@
+ export function averageLatency(samples) {
+-  return samples.length === 0 ? null : samples.reduce((a, b) => a + b, 0) / samples.length;
++  const total = samples.reduce((a, b) => a + b);
++  return total / samples.length;
+ }

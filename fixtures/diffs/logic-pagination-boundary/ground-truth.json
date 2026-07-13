@@ -1,0 +1,12 @@
+{
+  "fixtureId": "logic-pagination-boundary",
+  "title": "Page length replaces the continuation contract",
+  "synthetic": true,
+  "defects": [
+    {
+      "id": "logic-pagination-boundary/page-length-replaces-cursor",
+      "class": "logic-error",
+      "description": "Looping on page length ignores nextCursor: a short page with a cursor stops early, while a full final page with no cursor requests again."
+    }
+  ]
+}

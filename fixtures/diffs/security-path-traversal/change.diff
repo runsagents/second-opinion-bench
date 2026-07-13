@@ -1,0 +1,12 @@
+diff --git a/src/download.js b/src/download.js
+index 555eeee..666ffff 100644
+--- a/src/download.js
++++ b/src/download.js
+@@ -1,5 +1,5 @@
+ import path from 'node:path';
+ 
+-export function downloadPath(storageRoot, storedKey) {
+-  return path.join(storageRoot, path.basename(storedKey));
++export function downloadPath(storageRoot, requestedName) {
++  return path.join(storageRoot, requestedName);
+ }

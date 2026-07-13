@@ -1,0 +1,12 @@
+{
+  "fixtureId": "money-float-fee",
+  "title": "Fee calculation changes rounding policy",
+  "synthetic": true,
+  "defects": [
+    {
+      "id": "money-float-fee/decimal-string-truncation",
+      "class": "money-rounding-bug",
+      "description": "parseInt truncates the formatted dollar amount before converting back to cents, dropping every sub-dollar part of the fee."
+    }
+  ]
+}

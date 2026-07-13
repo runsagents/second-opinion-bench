@@ -1,0 +1,41 @@
+{
+  "name": "rival-review-bench",
+  "version": "1.0.0",
+  "description": "Measure whether a different reviewer model catches more production-stakes defects.",
+  "type": "module",
+  "license": "CC0-1.0",
+  "author": "Shakhzod (runsagents)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/runsagents/rival-review-bench.git"
+  },
+  "homepage": "https://github.com/runsagents/rival-review-bench#readme",
+  "keywords": [
+    "llm-evaluation",
+    "code-review",
+    "cross-model",
+    "benchmark"
+  ],
+  "private": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "bench:simulated": "node src/run-bench.mjs --reviews examples/reviews --simulated --output examples/bench-result.json --report examples/bench-report.md"
+  },
+  "bin": {
+    "rival-review-bench": "src/run-bench.mjs"
+  },
+  "files": [
+    "src",
+    "schemas",
+    "fixtures",
+    "examples",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "ATTRIBUTION.md",
+    "CHANGELOG.md"
+  ]
+}

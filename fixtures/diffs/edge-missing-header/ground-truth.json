@@ -1,0 +1,12 @@
+{
+  "fixtureId": "edge-missing-header",
+  "title": "Absent request ID header crashes",
+  "synthetic": true,
+  "defects": [
+    {
+      "id": "edge-missing-header/undefined-trim",
+      "class": "missing-edge-case",
+      "description": "Requests without x-request-id call trim on undefined instead of generating a fallback ID."
+    }
+  ]
+}

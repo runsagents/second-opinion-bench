@@ -1,0 +1,12 @@
+{
+  "fixtureId": "security-unverified-token",
+  "title": "JWT claims are decoded but not verified",
+  "synthetic": true,
+  "defects": [
+    {
+      "id": "security-unverified-token/signature-not-verified",
+      "class": "security-slip",
+      "description": "decodeToken accepts attacker-controlled claims without checking the JWT signature."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/runsagents/rival-review-bench/schemas/bench-result.schema.json",
+  "title": "Rival Review Bench Result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "corpus", "reviewers", "pairs"],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "simulated": { "type": "boolean" },
+    "corpus": { "$ref": "#/$defs/corpus" },
+    "reviewers": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/reviewer" }
+    },
+    "pairs": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/pair" }
+    }
+  },
+  "$defs": {
+    "defectClass": {
+      "enum": [
+        "logic-error",
+        "missing-edge-case",
+        "security-slip",
+        "money-rounding-bug",
+        "concurrency-hazard",
+        "silent-behavior-change"
+      ]
+    },
+    "corpus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fixtureCount", "plantedDefectCount", "defectClasses"],
+      "properties": {
+        "fixtureCount": { "type": "integer", "minimum": 1 },
+        "plantedDefectCount": { "type": "integer", "minimum": 1 },
+        "defectClasses": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/defectClass" }
+        }
+      }
+    },
+    "totals": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["plantedDefectCount", "caughtDefectCount", "missedDefectCount", "falsePositiveCount", "recall"],
+      "properties": {
+        "plantedDefectCount": { "type": "integer", "minimum": 1 },
+        "caughtDefectCount": { "type": "integer", "minimum": 0 },
+        "missedDefectCount": { "type": "integer", "minimum": 0 },
+        "falsePositiveCount": { "type": "integer", "minimum": 0 },
+        "recall": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "classScore": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["plantedDefectCount", "caughtDefectCount", "recall"],
+      "properties": {
+        "plantedDefectCount": { "type": "integer", "minimum": 1 },
+        "caughtDefectCount": { "type": "integer", "minimum": 0 },
+        "recall": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "byClass": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": { "$ref": "#/$defs/classScore" },
+      "propertyNames": { "$ref": "#/$defs/defectClass" }
+    },
+    "falsePositive": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fixtureId", "id"],
+      "properties": {
+        "fixtureId": { "type": "string", "minLength": 1 },
+        "id": { "type": "string", "minLength": 1 }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reviewedFixtureCount", "totalFixtureCount", "missingFixtureIds"],
+      "properties": {
+        "reviewedFixtureCount": { "type": "integer", "minimum": 0 },
+        "totalFixtureCount": { "type": "integer", "minimum": 1 },
+        "missingFixtureIds": { "type": "array", "items": { "type": "string" }, "uniqueItems": true }
+      }
+    },
+    "reviewer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reviewer", "coverage", "totals", "byClass", "caughtDefectIds", "missedDefectIds", "falsePositives"],
+      "properties": {
+        "reviewer": { "type": "string", "minLength": 1 },
+        "coverage": { "$ref": "#/$defs/coverage" },
+        "totals": { "$ref": "#/$defs/totals" },
+        "byClass": { "$ref": "#/$defs/byClass" },
+        "caughtDefectIds": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "missedDefectIds": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "falsePositives": { "type": "array", "items": { "$ref": "#/$defs/falsePositive" }, "uniqueItems": true }
+      }
+    },
+    "uplift": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["baselineReviewer", "addedReviewer", "addedDefectIds", "addedDefectCount", "recallPointGain"],
+      "properties": {
+        "baselineReviewer": { "type": "string", "minLength": 1 },
+        "addedReviewer": { "type": "string", "minLength": 1 },
+        "addedDefectIds": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "addedDefectCount": { "type": "integer", "minimum": 0 },
+        "recallPointGain": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "pair": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reviewers", "totals", "byClass", "caughtDefectIds", "missedDefectIds", "overlapDefectIds", "uplift"],
+      "properties": {
+        "reviewers": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "totals": { "$ref": "#/$defs/totals" },
+        "byClass": { "$ref": "#/$defs/byClass" },
+        "caughtDefectIds": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "missedDefectIds": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "overlapDefectIds": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "uplift": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "$ref": "#/$defs/uplift" }
+        }
+      }
+    }
+  }
+}

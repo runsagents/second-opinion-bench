@@ -1,0 +1,16 @@
+diff --git a/src/profile.js b/src/profile.js
+index ddd9999..eee0000 100644
+--- a/src/profile.js
++++ b/src/profile.js
+@@ -1,9 +1,10 @@
+ import { logger } from './logger.js';
+ 
+ export async function loadProfile(client, userId) {
+   try {
+     return await client.get(`/profiles/${userId}`);
+   } catch (error) {
+-    throw new ProfileLoadError(userId, { cause: error });
++    logger.warn('profile unavailable', { userId });
++    return {};
+   }
+ }

@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-b",
+  "fixtureId": "concurrency-idempotency-race",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "concurrency-idempotency-race/check-then-act", "summary": "The idempotency check and side effect are not atomic." }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-b",
+  "fixtureId": "security-path-traversal",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "security-path-traversal/uncontained-user-path", "summary": "Decoded traversal segments can escape the storage root." }
+  ]
+}

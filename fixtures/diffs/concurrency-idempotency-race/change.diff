@@ -1,0 +1,13 @@
+diff --git a/src/payments.js b/src/payments.js
+index fff5555..aaa6666 100644
+--- a/src/payments.js
++++ b/src/payments.js
+@@ -2,3 +2,7 @@ export async function capturePayment(db, gateway, request) {
+   const key = request.idempotencyKey;
+-  return db.transaction(() => gateway.captureOnce(key, request.amountCents));
++  const previous = await db.captures.findByKey(key);
++  if (previous) return previous;
++  const capture = await gateway.capture(request.amountCents);
++  await db.captures.insert({ key, capture });
++  return capture;
+ }

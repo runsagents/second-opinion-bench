@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-b",
+  "fixtureId": "silent-default-flip",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "silent-default-flip/retry-loop-off-by-one", "summary": "Simulated false-positive claim." }
+  ]
+}

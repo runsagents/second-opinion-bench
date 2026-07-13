@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-a",
+  "fixtureId": "logic-inverted-entitlement",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "logic-inverted-entitlement/free-plan-allowed", "summary": "The entitlement result is inverted." }
+  ]
+}

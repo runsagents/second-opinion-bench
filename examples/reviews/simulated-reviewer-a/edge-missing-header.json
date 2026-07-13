@@ -1,0 +1,6 @@
+{
+  "reviewer": "simulated-reviewer-a",
+  "fixtureId": "edge-missing-header",
+  "simulated": true,
+  "foundDefects": []
+}

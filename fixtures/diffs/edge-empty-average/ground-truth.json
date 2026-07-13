@@ -1,0 +1,12 @@
+{
+  "fixtureId": "edge-empty-average",
+  "title": "Empty sample set throws",
+  "synthetic": true,
+  "defects": [
+    {
+      "id": "edge-empty-average/reduce-without-seed",
+      "class": "missing-edge-case",
+      "description": "Calling reduce without an initial value throws for an empty samples array instead of returning null."
+    }
+  ]
+}

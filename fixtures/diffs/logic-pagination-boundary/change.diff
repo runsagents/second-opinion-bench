@@ -1,0 +1,13 @@
+diff --git a/src/list-orders.js b/src/list-orders.js
+index 1212121..3434343 100644
+--- a/src/list-orders.js
++++ b/src/list-orders.js
+@@ -8,6 +8,7 @@ export async function listAllOrders(client, pageSize = 100) {
+     orders.push(...page.items);
+     cursor = page.nextCursor;
+-  } while (cursor !== null);
++    if (page.items.length < pageSize) break;
++  } while (page.items.length === pageSize);
+ 
+   return orders;
+ }

@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-b",
+  "fixtureId": "concurrency-lost-update",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "concurrency-lost-update/read-modify-write-race", "summary": "Parallel reservations can overwrite the same stock count." }
+  ]
+}

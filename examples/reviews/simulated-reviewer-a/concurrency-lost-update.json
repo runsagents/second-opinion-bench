@@ -1,0 +1,6 @@
+{
+  "reviewer": "simulated-reviewer-a",
+  "fixtureId": "concurrency-lost-update",
+  "simulated": true,
+  "foundDefects": []
+}

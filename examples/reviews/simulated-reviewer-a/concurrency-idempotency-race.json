@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-a",
+  "fixtureId": "concurrency-idempotency-race",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "concurrency-idempotency-race/check-then-act", "summary": "Concurrent requests can both capture before insert." }
+  ]
+}

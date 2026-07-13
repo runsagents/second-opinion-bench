@@ -1,0 +1,8 @@
+{
+  "reviewer": "simulated-reviewer-b",
+  "fixtureId": "silent-error-swallow",
+  "simulated": true,
+  "foundDefects": [
+    { "id": "silent-error-swallow/error-becomes-empty-object", "summary": "Failures now masquerade as successful empty profiles." }
+  ]
+}

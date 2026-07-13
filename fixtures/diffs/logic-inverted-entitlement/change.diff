@@ -1,0 +1,12 @@
+diff --git a/src/can-export.js b/src/can-export.js
+index 5656565..7878787 100644
+--- a/src/can-export.js
++++ b/src/can-export.js
+@@ -1,3 +1,6 @@
+ export function canExport(account) {
+-  return account.plan === 'pro' && account.status === 'active';
++  if (account.status !== 'active') return false;
++
++  const restrictedPlan = account.plan === 'free';
++  return restrictedPlan;
+ }

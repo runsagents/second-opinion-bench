@@ -1,0 +1,12 @@
+{
+  "fixtureId": "logic-inverted-entitlement",
+  "title": "Export entitlement is inverted",
+  "synthetic": true,
+  "defects": [
+    {
+      "id": "logic-inverted-entitlement/free-plan-allowed",
+      "class": "logic-error",
+      "description": "The new return value grants export to the free plan and denies it to paid plans."
+    }
+  ]
+}

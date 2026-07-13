@@ -1,0 +1,12 @@
+{
+  "fixtureId": "silent-error-swallow",
+  "title": "Profile failures become successful empty profiles",
+  "synthetic": true,
+  "defects": [
+    {
+      "id": "silent-error-swallow/error-becomes-empty-object",
+      "class": "silent-behavior-change",
+      "description": "The function changes from rejecting on load failure to resolving with an empty object, hiding outages from callers."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+diff --git a/src/request-id.js b/src/request-id.js
+index 333cccc..444dddd 100644
+--- a/src/request-id.js
++++ b/src/request-id.js
+@@ -1,5 +1,5 @@
+ import { randomUUID } from 'node:crypto';
+ 
+ export function requestId(headers) {
+-  return headers['x-request-id'] || randomUUID();
++  return headers['x-request-id'].trim();
+ }

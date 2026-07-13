@@ -1,0 +1,6 @@
+{
+  "reviewer": "simulated-reviewer-a",
+  "fixtureId": "money-line-rounding",
+  "simulated": true,
+  "foundDefects": []
+}

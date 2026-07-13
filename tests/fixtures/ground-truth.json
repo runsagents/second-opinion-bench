@@ -1,0 +1,20 @@
+[
+  {
+    "fixtureId": "logic-boundary",
+    "defects": [
+      { "id": "logic-boundary/wrong-comparator", "class": "logic-error", "description": "Boundary comparison is reversed." }
+    ]
+  },
+  {
+    "fixtureId": "empty-input",
+    "defects": [
+      { "id": "empty-input/reduce-without-seed", "class": "missing-edge-case", "description": "Empty input throws." }
+    ]
+  },
+  {
+    "fixtureId": "money-rounding",
+    "defects": [
+      { "id": "money-rounding/per-line-rounding", "class": "money-rounding-bug", "description": "Rounding each line changes the total." }
+    ]
+  }
+]

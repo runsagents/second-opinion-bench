@@ -1,0 +1,10 @@
+diff --git a/src/retry-policy.js b/src/retry-policy.js
+index bbb7777..ccc8888 100644
+--- a/src/retry-policy.js
++++ b/src/retry-policy.js
+@@ -1,4 +1,4 @@
+ export function shouldRetry(config, error) {
+-  const retryEnabled = config.retryEnabled ?? true;
++  const retryEnabled = config.retryEnabled ?? false;
+   return retryEnabled && error.retryable === true;
+ }
