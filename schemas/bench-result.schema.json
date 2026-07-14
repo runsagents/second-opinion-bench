@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/runsagents/rival-review-bench/schemas/bench-result.schema.json",
-  "title": "Rival Review Bench Result",
+  "$id": "https://github.com/runsagents/second-opinion-bench/schemas/bench-result.schema.json",
+  "title": "Second Opinion Bench Result",
   "type": "object",
   "additionalProperties": false,
   "required": ["schemaVersion", "corpus", "reviewers", "pairs"],

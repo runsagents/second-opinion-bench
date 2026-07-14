@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## 1.1.0 — 2026-07-14
+
+- Rename `rival-review-bench` to `second-opinion-bench`: rival implied adversary; the field says second opinion.
+- Update the companion-skill reference, package and CLI metadata, schema IDs, reports, examples, and documentation.
+
 ## 1.0.0 — 2026-07-14
 
 - Added a balanced corpus of 12 synthetic buggy diffs across six defect classes.

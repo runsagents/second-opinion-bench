@@ -6,7 +6,7 @@ import { spawnSync } from 'node:child_process';
 import test from 'node:test';
 
 test('CLI recursively loads verdict files and writes result plus simulated report', async (t) => {
-  const temporary = await mkdtemp(path.join(tmpdir(), 'rival-review-bench-'));
+  const temporary = await mkdtemp(path.join(tmpdir(), 'second-opinion-bench-'));
   t.after(() => rm(temporary, { recursive: true, force: true }));
 
   const [groundTruths, verdicts] = await Promise.all([
@@ -46,7 +46,7 @@ test('CLI recursively loads verdict files and writes result plus simulated repor
 });
 
 test('CLI rejects an empty reviews directory without attempting model calls', async (t) => {
-  const temporary = await mkdtemp(path.join(tmpdir(), 'rival-review-bench-empty-'));
+  const temporary = await mkdtemp(path.join(tmpdir(), 'second-opinion-bench-empty-'));
   t.after(() => rm(temporary, { recursive: true, force: true }));
   await mkdir(path.join(temporary, 'reviews'));
 

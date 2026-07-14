@@ -1,15 +1,15 @@
 {
-  "name": "rival-review-bench",
-  "version": "1.0.0",
-  "description": "Measure whether a different reviewer model catches more production-stakes defects.",
+  "name": "second-opinion-bench",
+  "version": "1.1.0",
+  "description": "Measure whether a second, independent reviewer model catches more production-stakes defects.",
   "type": "module",
   "license": "CC0-1.0",
   "author": "Shakhzod (runsagents)",
   "repository": {
     "type": "git",
-    "url": "https://github.com/runsagents/rival-review-bench.git"
+    "url": "https://github.com/runsagents/second-opinion-bench.git"
   },
-  "homepage": "https://github.com/runsagents/rival-review-bench#readme",
+  "homepage": "https://github.com/runsagents/second-opinion-bench#readme",
   "keywords": [
     "llm-evaluation",
     "code-review",
@@ -25,7 +25,7 @@
     "bench:simulated": "node src/run-bench.mjs --reviews examples/reviews --simulated --output examples/bench-result.json --report examples/bench-report.md"
   },
   "bin": {
-    "rival-review-bench": "src/run-bench.mjs"
+    "second-opinion-bench": "src/run-bench.mjs"
   },
   "files": [
     "src",

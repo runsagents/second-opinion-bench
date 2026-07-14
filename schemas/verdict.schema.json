@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/runsagents/rival-review-bench/schemas/verdict.schema.json",
-  "title": "Rival Review Bench Verdict",
+  "$id": "https://github.com/runsagents/second-opinion-bench/schemas/verdict.schema.json",
+  "title": "Second Opinion Bench Verdict",
   "description": "One reviewer's claims for one synthetic fixture diff.",
   "type": "object",
   "additionalProperties": false,

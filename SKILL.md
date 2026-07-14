@@ -1,9 +1,9 @@
 ---
-name: rival-review-bench
-description: Measure whether independent reviewer models catch complementary defects in the rival-review-bench synthetic corpus.
+name: second-opinion-bench
+description: Measure whether a second, independent reviewer model catches complementary defects in the second-opinion-bench synthetic corpus.
 ---
 
-# Rival Review Bench
+# Second Opinion Bench
 
 Use this skill when asked to produce benchmark verdicts with the current model or to grade verdicts already produced elsewhere.
 
