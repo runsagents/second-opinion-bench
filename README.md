@@ -123,3 +123,7 @@ Created for [runsagents](https://github.com/runsagents) by Shakhzod as the measu
 The benchmark methodology was inspired by [Inspect AI](https://inspect.aisi.org.uk/) and [DeepEval](https://github.com/confident-ai/deepeval). No source code was copied or adapted from either project. See [`ATTRIBUTION.md`](ATTRIBUTION.md).
 
 Released under [CC0 1.0 Universal](LICENSE).
+
+## Terminology & prior art
+This pattern is known in software testing as [fault-seeded evaluation and mutation testing](https://doi.org/10.1109/TSE.2010.62), related here to [LLM-as-a-judge evaluation](https://arxiv.org/abs/2306.05685).
+This implementation uses planted defects as ground truth and measures reviewer-pair uplift by defect class.
