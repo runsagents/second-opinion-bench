@@ -3,6 +3,22 @@
 
 # rival-review-bench
 
+| | |
+|---|---|
+| **Problem** | A second reviewer can add cost without catching defects the first reviewer missed |
+| **Theory** | [Fault-seeded evaluation and mutation testing](https://doi.org/10.1109/TSE.2010.62) measure detection against deliberately planted faults |
+| **This tool** | A local harness grades reviewer verdicts on planted defects and measures pair uplift |
+
+```mermaid
+flowchart LR
+  A[Twelve planted diffs] --> B[Reviewer verdict JSON]
+  B --> C[Ground truth grading]
+  C --> D[Recall false positives coverage]
+  D --> E[Reviewer pair union]
+  E --> F[Directional uplift]
+```
+
+
 ## The model approved its own blind spot
 
 A change reached the final review gate. The same model that helped write it reviewed it, found the code coherent, and approved it. The defect survived—not because the model was careless, but because the assumptions that shaped the implementation also shaped the review.
