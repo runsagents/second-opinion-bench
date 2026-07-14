@@ -1,4 +1,4 @@
-# Rival Review Bench Report — SIMULATED
+# Second Opinion Bench Report — SIMULATED
 
 > **SIMULATED:** These are simulated verdicts, not measured model performance.
 

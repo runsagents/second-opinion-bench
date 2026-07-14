@@ -1,7 +1,7 @@
 **Production stakes:** cross-model review is useful only if it catches defects the first reviewer would ship.
-**Companion to `rival-review`:** this benchmark measures whether bringing a different model actually adds defect recall.
+**Companion to `second-opinion`:** this benchmark measures whether bringing a second, independent model actually adds defect recall.
 
-# rival-review-bench
+# second-opinion-bench
 
 | | |
 |---|---|
@@ -25,7 +25,13 @@ A change reached the final review gate. The same model that helped write it revi
 
 The model approved its own blind spot.
 
-`rival-review` responds by assigning an adversarial review to a different model. `rival-review-bench` is the measurement companion: it tests whether that second perspective catches defects the first misses before you trust the pattern in production.
+`second-opinion` responds by assigning an adversarial review to a second, independent model. `second-opinion-bench` is the measurement companion: it tests whether that second perspective catches defects the first misses before you trust the pattern in production.
+
+## Install
+
+```sh
+npx skills add runsagents/second-opinion-bench
+```
 
 ## What it measures
 
@@ -45,8 +51,8 @@ For each reviewer pair it reports union recall and directional uplift. For revie
 Requirements: Node.js 20 or newer. There are no runtime or test dependencies to install.
 
 ```sh
-git clone https://github.com/runsagents/rival-review-bench.git
-cd rival-review-bench
+git clone https://github.com/runsagents/second-opinion-bench.git
+cd second-opinion-bench
 node --test
 npm run bench:simulated
 ```
@@ -134,7 +140,7 @@ Reviewer labels should preserve the model/version and material prompt or agent c
 
 ## Attribution
 
-Created for [runsagents](https://github.com/runsagents) by Shakhzod as the measurement companion to `rival-review`.
+Created for [runsagents](https://github.com/runsagents) by Shakhzod as the measurement companion to `second-opinion`.
 
 The benchmark methodology was inspired by [Inspect AI](https://inspect.aisi.org.uk/) and [DeepEval](https://github.com/confident-ai/deepeval). No source code was copied or adapted from either project. See [`ATTRIBUTION.md`](ATTRIBUTION.md).
 

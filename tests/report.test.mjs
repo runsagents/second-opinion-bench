@@ -25,7 +25,7 @@ test('renders a clearly labeled simulated report with class and pair matrices', 
     pairs: [],
   }, { simulated: true });
 
-  assert.match(markdown, /^# Rival Review Bench Report — SIMULATED/m);
+  assert.match(markdown, /^# Second Opinion Bench Report — SIMULATED/m);
   assert.match(markdown, /These are simulated verdicts, not measured model performance\./);
   assert.match(markdown, /\| Reviewer \| Coverage \| Recall \| False positives \|/);
   assert.match(markdown, /\| model-a \| 1\/1 \| 100\.0% \(1\/1\) \| 0 \|/);

@@ -17,7 +17,7 @@ function pairLabel(reviewers) {
 /** Render a benchmark result as a stable Markdown report. */
 export function renderMarkdownReport(result, { simulated = false } = {}) {
   const lines = [];
-  lines.push(`# Rival Review Bench Report${simulated ? ' — SIMULATED' : ''}`, '');
+  lines.push(`# Second Opinion Bench Report${simulated ? ' — SIMULATED' : ''}`, '');
   if (simulated) {
     lines.push('> **SIMULATED:** These are simulated verdicts, not measured model performance.', '');
   }
